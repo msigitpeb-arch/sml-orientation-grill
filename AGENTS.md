@@ -17,7 +17,8 @@ Typical request: *"buatkan contoh studi kasus yang relevan untuk tim SML berdasa
 | 3 | `references/sources-text/02-draft-modul-atc4.md` | Full text of Draft Modul ATC#4: the format and writing style to imitate | No |
 | 4 | `references/sources-text/03-report-atc4.md` | Full text of the ATC#4 report: what worked in earlier SML training | No |
 | 5 | `references/program-design.md`, `references/atc4-patterns.md` | Short summaries of 2–4 | Only to fix a mistake against 2–4 |
-| 6 | `references/case-bank.md` | Real project patterns per unit | Yes: add entries from documents the user supplies |
+| 6 | `references/case-bank.md` | Real project patterns per unit | Yes: add entries from documents the user supplies (section 10) |
+| 6b | `knowledge/<unit>/profile.md` | Sourced facts about Sinergis / Greenwise, open gaps, ingest log; raw documents in `knowledge/<unit>/inbox/` | Yes (section 10) |
 | 7 | `references/grill-questions.md` | Questions for Phase 1 | Yes, with user approval |
 | 8 | `templates/module-outline.md`, `references/content-schema.md` | Chapter outline and JSON format | Keep in line with 1 |
 
@@ -99,5 +100,17 @@ If your agent has none of these hooks, start with: *"Read AGENTS.md in this repo
 ## 9. Maintaining this repository
 
 - Changing locked values: update the source document in `sources/`, re-extract to `references/sources-text/`, update `locked-spec.json`, run `python tests/test_checker.py` (must print `11/11 passed` or more), commit together.
-- New real project: case-bank entry + blocklist update in one commit.
+- New real project: follow section 10 (profile + case-bank entry + blocklist update in one commit).
 - Keep `README.md` usage steps in line with section 5.
+
+## 10. Mode "ingest knowledge" (adding a proposal, quotation, RFP or report)
+
+Triggered by requests like "ingest knowledge", "tambah proposal Sinergis", "update skill dengan dokumen ini", or by new files in `knowledge/<unit>/inbox/`. Human-readable version: `UPDATING.md` part A.
+
+1. List new files in `knowledge/sinergis/inbox/` and `knowledge/greenwise/inbox/` (files not yet in the "Dokumen yang sudah di-ingest" table of that unit's `profile.md`). If the user attached a file in chat instead, save it there with the naming rule in `knowledge/README.md`.
+2. Read each document fully. If it contains client employees' personal data (salary lists, NIK, CVs), stop and ask the user to remove or mask it before it is committed.
+3. Update `knowledge/<unit>/profile.md`: new facts with the file name as source, the ingest table (file, date, case-bank ids, your agent name), and the "Gap" table.
+4. Update `references/case-bank.md`: turn a matching `needs-source` entry into `sourced` (add `- Source:`) or add a new entry with the next id. Patterns only: client *type*, trigger, need, data, pitfalls. No client or person names, prices or contract values.
+5. Append real client and distinctive project names to `references/blocklist.txt`.
+6. Run `python tests/test_knowledge.py` and `python tests/test_checker.py`; both must pass.
+7. Show the user the diff summary (files, new or changed entries) and ask before committing. Commit message: `Ingest <type> <unit>: <topic>`. Push only if the user agrees.

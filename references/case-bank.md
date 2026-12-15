@@ -49,7 +49,7 @@ Service lines seen in proposals: ESG & sustainability management, sustainability
 - Good for: Sim 3 calculation error and data-gap caveat.
 
 ### GW-07 · Climate risk study for infrastructure (toll road) · sourced
-- Source: Tol Bakter proposal (Oct 2026), `library/services/climate-risk.yaml` in the greenwise-proposal skill. 6-month plan, payment terms 15/65/20.
+- Source: climate risk proposal for a toll road operator (Oct 2026); `library/services/climate-risk.yaml` in the greenwise-proposal skill. 6-month plan, payment terms 15/65/20.
 - Need: hazard × exposure × vulnerability, CMIP6 scenarios, PIEVC, MACC, roadmap.
 - Pitfall: scope creep, site visit logistics, data requests tracked in an Information Request Log.
 - Good for: Sim 2 curveball 2 ("can you finish the risk map by Friday with AI?").
@@ -61,7 +61,7 @@ Service lines seen in proposals: ESG & sustainability management, sustainability
 - Good for: Sim 3 unverified claim.
 
 ### GW-09 · Cooperative / commodity organisation due diligence & TA · sourced
-- Source: proposal "BambooCoop DD & TA" (Aug 2026); portfolio `ybll-organizational` (2025).
+- Source: due diligence & technical assistance proposal for a commodity cooperative (Aug 2026); organisational development project for a commodity foundation (2025).
 - Need: organisational review, investment readiness, capacity building.
 - Good for: cross-unit hook (organisational structure and HR → Sinergis).
 
@@ -71,32 +71,45 @@ Service lines seen in proposals: ESG & sustainability management, sustainability
 
 Known from SML documents: HRBP and Client Support HRBP divisions sit under Sinergis; the Arunika model answer maps turnover to "HR consulting"; HRBP first project = job posting + screening + shortlist; SML builds and runs **SinergisHRM** (HR & payroll application: employees, attendance, payroll, BPJS, PPh 21 / Coretax export, approval workflow, employee self-service, ISO 27001/27701 controls); internal pitching scenario "Sinergis → PT Growth Excellent" (10 Feb 2026).
 
-**No Sinergis proposal or quotation has been loaded yet.** Ask the user for them and turn each into a `sourced` entry.
+Unit profile with sources and open gaps: `knowledge/sinergis/profile.md`. Only SN-07 is backed by a client document so far; the rest wait for proposals or quotations (see `UPDATING.md`).
+
+### SN-07 · International NGO tenders payroll software · sourced
+- Source: response to an RFP for supply, installation and support of payroll software, Nov 2026 (client name in blocklist); SinergisHRM product notes.
+- Trigger: formal RFP with a closing date and time; proposal and demo in English.
+- Need: payroll (PPh 21 TER, BPJS), payslips, monthly leave report, statutory exports, data isolation per entity, audit of exports, support after go-live.
+- Typical data: employee master, salary components, leave balances per leave type (often not ready from the client side).
+- Constraint / pitfalls: hard deadline; gaps between RFP requirements and the current product; promising features that do not exist yet; leave and salary data shared loosely during demo preparation; English-language deliverables.
+- Good for: Sim 1 (formal RFP inquiry, spot deadline and clarification channel), Sim 2 curveball ("send us all employee data so you can demo with real numbers"; "can the system do X by Friday?"), Sim 3 (wrong PPh 21 or BPJS figure, salary data in an attachment), BD first project (draft proposal from an RFP).
 
 ### SN-01 · High turnover, management wants to know why · needs-source
 - Pattern: manufacturer or services company, turnover 25–35% in operators/front-liners.
 - Need: exit data analysis, engagement survey, root cause, retention plan.
 - Typical data: headcount per month, resignations per department, exit interview notes, salary bands.
 - Pitfalls: personal data (NIK, salary) shared loosely; blaming employees ("lazy"); small samples.
+- Good for: Sim 1 (two needs, one deadline), Sim 2 curveball 1 (full employee list with NIK and salary via WhatsApp), Sim 3 (judgemental cause, personal data attached, wrong turnover percentage).
 
 ### SN-02 · Recruitment / talent acquisition for a client position · needs-source
 - Pattern: client needs admin/staff hires quickly.
 - Need: job posting, screening, shortlist of 5, interview schedule.
 - Pitfalls: CVs and phone numbers sent over personal chat; discriminatory criteria in the posting (age, gender, appearance); shortlist without stated criteria.
+- Good for: HRBP first project; Sim 2 third curveball ("guarantee the candidates will pass", or a gift to include a relative in the shortlist); Sim 3 (discriminatory posting text, CVs attached).
 
 ### SN-03 · Payroll and HRIS implementation (SinergisHRM) · needs-source
 - Pattern: SME moving from spreadsheets to an HRIS; payroll errors, late BPJS, PPh 21 under TER.
 - Need: data migration, payroll setup, approval flows, training for HR admin.
 - Typical data: employee master, salary components, attendance logs.
 - Pitfalls: wrong PPh 21 or BPJS calculation, salary data exposed, "the system will fix everything" expectations, go-live date pressure.
+- Good for: Sim 2 curveball 2 ("go live by Friday, just let AI set up the payroll"), Sim 3 calculation error (BPJS or PPh 21 figure).
 
 ### SN-04 · HR policy / company regulation (Peraturan Perusahaan) and contracts · needs-source
 - Pattern: growing company without updated PP, PKWT misuse.
 - Pitfalls: citing regulation wrongly (verify against PP 35/2021 and current Manpower rules); promising legal certainty.
+- Good for: Sim 3 unverified regulatory claim; Sim 2 promise beyond authority ("confirm this contract is 100% legal").
 
 ### SN-05 · HRBP outsourcing / Client Support · needs-source
 - Pattern: client outsources HR administration to Sinergis HRBP; monthly monitoring report + MoM.
 - Pitfalls: missed SLA, unclear owner of follow-ups, client asks for data outside the agreement.
+- Good for: Client Support first project (monitoring report + MoM); Sim 3 vague next steps and date inconsistency.
 
 ### SN-06 · Organisation and competency framework (PMC, 9-box) · needs-source
 - Pattern: client wants a competency matrix and assessment, like SML's own CDP/PMC.

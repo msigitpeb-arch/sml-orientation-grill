@@ -14,6 +14,7 @@ Bisa dipakai di: Claude (Code, Desktop, claude.ai), ChatGPT / Codex, Gemini CLI,
 
 ```
 AGENTS.md                      aturan utama untuk SEMUA agent (sumber kebenaran)
+UPDATING.md                    cara menambah knowledge / mengubah skill (manusia & agent)
 SKILL.md                       entry point Claude skill → menunjuk AGENTS.md
 CLAUDE.md, GEMINI.md           pointer ke AGENTS.md
 .github/copilot-instructions.md pointer ke AGENTS.md
@@ -27,6 +28,11 @@ references/
   grill-questions.md           daftar pertanyaan grill per ronde
   content-schema.md            format content.json
   blocklist.txt                nama klien nyata yang dilarang muncul di modul
+knowledge/
+  README.md                    aturan folder knowledge
+  sinergis/profile.md          fakta Sinergis bersumber + gap yang menunggu proposal
+  sinergis/inbox/              taruh proposal / quotation / RFP Sinergis di sini
+  greenwise/profile.md, inbox/ sama untuk Greenwise
 templates/
   module-outline.md            kerangka bab docx
   state-template.md            file state supaya agent tidak kehilangan konteks
@@ -37,6 +43,7 @@ scripts/
   check_module.py              validasi content.json terhadap locked-spec (wajib PASS)
   build_module.py              render content.json → .docx
 tests/test_checker.py          bukti pengecek menolak 10 jenis penyimpangan
+tests/test_knowledge.py        menjaga case bank & profil tetap rapi dan anonim
 requirements.txt               python-docx
 ```
 
@@ -69,14 +76,20 @@ Cek semuanya jalan:
 python Sml-orientation-grill/tests/test_checker.py
 ```
 
-Harus keluar `11/11 passed`.
+Harus keluar `11/11 passed`. Lalu:
+
+```powershell
+python Sml-orientation-grill/tests/test_knowledge.py
+```
+
+Harus keluar `PASS  knowledge consistent`.
 
 ### Per agent
 
 | Agent | Cara pasang |
 |---|---|
 | **Claude Code / Desktop** | Clone ke folder skill dengan nama `sml-orientation-simulation`: `git clone https://github.com/msigitpeb-arch/Sml-orientation-grill.git $HOME\.claude\skills\sml-orientation-simulation`. Skill terpanggil otomatis dari kalimat seperti "buatkan contoh studi kasus…". |
-| **Claude.ai (Projects)** | Upload `AGENTS.md`, `SKILL.md`, folder `references/`, `templates/`, dan `examples/arunika-greenwise.content.json` sebagai project knowledge. Tanpa Python → AGENTS.md bagian 7. |
+| **Claude.ai (Projects)** | Upload `AGENTS.md`, `SKILL.md`, folder `references/`, `knowledge/` (tanpa inbox), `templates/`, dan `examples/arunika-greenwise.content.json` sebagai project knowledge. Tanpa Python → AGENTS.md bagian 7. |
 | **OpenAI Codex / OpenCode / Kilo Code / Cursor / Aider / Antigravity** | Buka repo ini sebagai workspace (atau tambahkan sebagai folder). Agent membaca `AGENTS.md` otomatis. Kalau tidak, awali prompt dengan: *"Baca AGENTS.md dan ikuti."* |
 | **Gemini CLI** | Jalankan dari folder repo; `GEMINI.md` menunjuk ke `AGENTS.md`. |
 | **ChatGPT web / Custom GPT** | Upload `AGENTS.md`, `references/locked-spec.json`, tiga file di `references/sources-text/`, `references/case-bank.md`, `references/grill-questions.md`, `examples/arunika-greenwise.content.json`. Jalankan dua script di komputer sendiri (bagian "Langkah 4"). |
@@ -104,6 +117,8 @@ Agent bertanya per ronde. Tiap pertanyaan ada jawaban rekomendasi, jadi kamu cuk
 | 2 · Basis kasus | pola proyek nyata dari case bank, klien fiktif baru atau skenario pitching lama, pengait lintas unit |
 | 3 · Integritas | curveball ketiga (janji di luar wewenang, gratifikasi, data kompetitor), tingkat kesulitan, penulis laporan Sim 3 |
 | 4 · Tambahan | pre/post test, output bridge, rubric |
+
+Status knowledge Sinergis saat ini: baru SN-07 (tender software payroll) yang bersumber dokumen; sisanya menunggu proposal (lihat `knowledge/sinergis/profile.md` bagian Gap).
 
 Kalau unit **Sinergis** dipilih dan pola kasusnya masih `needs-source`, agent minta **proposal/quotation Sinergis**. Lampirkan filenya. Agent mengambil polanya saja (tanpa nama klien dan harga), menambahkannya ke `case-bank.md`, dan memasukkan nama klien nyata ke `blocklist.txt`. Kalau kamu memilih lanjut tanpa dokumen, modul diberi label "Basis: inferred".
 
@@ -156,9 +171,9 @@ Sesi 4 (Day 10) adalah presentasi proyek pertama, tanpa simulasi. Output 1–4 b
 
 | Mau apa | Lakukan |
 |---|---|
-| Tambah proyek nyata | Tambah entri di `references/case-bank.md` (format di akhir file), tambahkan nama klien nyata ke `references/blocklist.txt` |
+| Tambah proposal / quotation / RFP (Sinergis atau Greenwise) | Taruh file di `knowledge/<unit>/inbox/`, lalu minta agent: *"Baca AGENTS.md lalu jalankan mode ingest knowledge (bagian 10)"*. Langkah manual lengkap: [`UPDATING.md`](UPDATING.md) bagian A |
 | Desain orientasi berubah | Ganti file di `sources/`, ekstrak ulang ke `references/sources-text/`, ubah `references/locked-spec.json`, jalankan `python tests/test_checker.py`, commit bersamaan |
-| Cek repo masih sehat | `python tests/test_checker.py` → `11/11 passed` |
+| Cek repo masih sehat | `python tests/test_checker.py` → `11/11 passed` dan `python tests/test_knowledge.py` → `PASS` |
 
 ## Troubleshooting
 
