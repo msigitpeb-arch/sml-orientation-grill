@@ -1,0 +1,18 @@
+# Real client and project names that must never appear in a generated module.
+# One term per line, matched case-insensitively as whole words. Add new real names here
+# whenever a proposal or quotation is added to references/case-bank.md.
+Modernland
+Bakter
+Bakauheni
+Terbanggi
+Hutama Karya
+Hakaaston
+Cakra Kema
+KEMA
+Rafflesia
+UNDP
+Sarana Multi Infrastruktur
+Aspen Medical
+TeamworX
+BambooCoop
+YBLL

@@ -1,0 +1,4 @@
+sml-orientation-work/
+__pycache__/
+*.pyc
+~$*.docx

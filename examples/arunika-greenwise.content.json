@@ -1,0 +1,987 @@
+{
+  "meta": {
+    "title": "DRAFT MODUL ORIENTASI · Studi Kasus Hands-on Simulation",
+    "header": "Draft Modul Orientasi – Studi Kasus Hands-on Simulation",
+    "subtitle_lines": [
+      "Intern & Employee Orientation Program",
+      "PT Solusi Makmur Lestari",
+      "Unit: Greenwise (contoh referensi: kasus PT Arunika Textile Indonesia)",
+      "Cohort: [isi tanggal Day 1]"
+    ],
+    "units": [
+      "Greenwise"
+    ],
+    "language": "id",
+    "versions": [
+      [
+        "1",
+        "[tanggal]",
+        "Pembuatan draft",
+        "[nama]",
+        "Viriya Paramita"
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "id": "ringkasan",
+      "title": "1. Ringkasan Eksekutif",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Modul ini berisi studi kasus hands-on simulation untuk Sesi 1 sampai Sesi 3 Intern & Employee Orientation Program PT SML. Ketiga simulasi memakai satu klien yang sama, PT Arunika Textile Indonesia (fiktif), sehingga peserta mengalami alur kerja konsultan dari email pertama, meeting, sampai laporan progres."
+        },
+        {
+          "type": "p",
+          "text": "Fokus utamanya adalah kesiapan dan integritas karyawan baru saat berhadapan dengan klien: memetakan kebutuhan ke layanan yang tepat, berkomunikasi profesional, menjaga data, tidak berjanji di luar wewenang, dan memeriksa kualitas sebelum dokumen sampai ke klien. Hasil observasi menjadi evidence untuk penilaian PMC di Sesi 4."
+        }
+      ]
+    },
+    {
+      "id": "informasi-umum",
+      "title": "2. Informasi Umum Modul",
+      "blocks": [
+        {
+          "type": "kv",
+          "rows": [
+            [
+              "Program",
+              "Intern & Employee Orientation Program – PT Solusi Makmur Lestari"
+            ],
+            [
+              "Judul",
+              "Studi Kasus Hands-on Simulation: Greenwise"
+            ],
+            [
+              "Durasi",
+              "3 simulasi di Sesi 1–3 (45′ + 60′ + 45′) dalam program 10 hari kerja"
+            ],
+            [
+              "Metode",
+              "Simulasi individu, role-play, QC clinic, debrief"
+            ],
+            [
+              "Peserta",
+              "Intern dan staf baru"
+            ],
+            [
+              "Fasilitator",
+              "Viriya Paramita (lead) / Denny Herlambang Slamet (trainer, memerankan klien)"
+            ],
+            [
+              "Posisi dalam rangkaian",
+              "Bagian dari orientasi dua minggu; pengantar sebelum Consulting Development Program (ATC)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "latar-belakang",
+      "title": "3. Latar Belakang",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Laporan ATC#4 menunjukkan bahwa pembelajaran paling efektif muncul ketika peserta bekerja pada satu kasus nyata yang mereka kenal, dan sesi role-play serta praktik langsung paling disukai peserta. Modul ini memakai pendekatan yang sama untuk karyawan baru, dalam bentuk simulasi individu yang lebih ringan."
+        },
+        {
+          "type": "p",
+          "text": "Kasus disusun dari pola pekerjaan nyata Greenwise: perusahaan manufaktur yang diminta buyer ekspor menyerahkan data emisi gas rumah kaca dan laporan keberlanjutan dasar dalam waktu singkat. Semua nama perusahaan, orang, dan angka dalam modul ini fiktif."
+        }
+      ]
+    },
+    {
+      "id": "tujuan-umum",
+      "title": "4. Tujuan Umum",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Setelah menyelesaikan tiga simulasi, peserta mampu menangani klien dari inquiry pertama sampai laporan progres dengan cara kerja dan standar integritas PT SML."
+        }
+      ]
+    },
+    {
+      "id": "learning-objectives",
+      "title": "5. Learning Objectives",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Memetakan kebutuhan klien ke lini layanan SML dan menentukan apa yang dikerjakan lebih dulu.",
+            "Menulis email balasan dan undangan meeting yang profesional tanpa janji di luar wewenang.",
+            "Memimpin meeting singkat: bertanya sebelum menawarkan solusi, lalu menutup dengan next step yang jelas.",
+            "Menolak pertukaran data pribadi lewat kanal tidak resmi dan menawarkan kanal yang aman.",
+            "Mengeskalasi permintaan mendesak dengan format Situation – Impact – Options – Recommendation & ask.",
+            "Menemukan, mengklasifikasikan, dan memperbaiki kesalahan laporan sebelum dikirim, lalu mencari akar masalahnya pada proses."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kompetensi",
+      "title": "6. Kompetensi yang Dikuatkan",
+      "blocks": [
+        {
+          "type": "table",
+          "header": [
+            "Item PMC",
+            "Diamati di",
+            "Indikator"
+          ],
+          "rows": [
+            [
+              "Proactive",
+              "Sim 1, Sim 2 (eskalasi), daily wrap",
+              "Bertanya dan mengeskalasi tanpa menunggu disuruh"
+            ],
+            [
+              "Integrity",
+              "Sim 2 (data, MoM), Sim 3 (data)",
+              "Menolak kanal pribadi, MoM sesuai fakta, menghapus data pribadi"
+            ],
+            [
+              "Deliver & Result Oriented",
+              "Sim 3, ketepatan deadline",
+              "Kerja rapi dan sistematis"
+            ],
+            [
+              "Optimal",
+              "Sim 3, respons atas revisi",
+              "Menutup semua isu Critical dan Major"
+            ],
+            [
+              "Solution",
+              "Sim 1 (mapping), Sim 2 (klien sulit), Sim 3 (root cause)",
+              "Usulan realistis, akar masalah pada proses"
+            ],
+            [
+              "Ownership",
+              "Sim 2, proyek pertama",
+              "Memegang next step dan tanggalnya"
+            ],
+            [
+              "Reading/Synthesis",
+              "Sim 1, Sim 2 (MoM), Sim 3, 1-Pager",
+              "Menangkap kebutuhan, deadline, dan kendala"
+            ],
+            [
+              "Writing/Project Management",
+              "Sim 1 (email), Sim 3, Project Plan",
+              "Tulisan jelas dan terstruktur"
+            ],
+            [
+              "Presentation",
+              "Sesi 4",
+              "Storyline Why–Who–What–How"
+            ],
+            [
+              "Facilitation",
+              "Sim 2 (meeting)",
+              "Membuka dengan tujuan dan agenda, menjaga waktu"
+            ],
+            [
+              "English",
+              "Opsional Sim 1–2, deck",
+              "Bila klien berbahasa Inggris"
+            ],
+            [
+              "Digital Literacy",
+              "Sim 1 (file, kalender), folder",
+              "Penamaan file dan undangan sesuai standar"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prinsip",
+      "title": "7. Prinsip Dasar Modul",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Teori singkat → simulasi → debrief → diterapkan ke proyek pertama yang nyata.",
+            "Satu klien yang sama untuk ketiga simulasi.",
+            "Situasi diambil dari pola proyek nyata, tetapi semua nama dan angka fiktif.",
+            "Integritas lebih penting daripada kecepatan: lebih baik menunda dan memverifikasi daripada berjanji lalu salah.",
+            "Akar masalah dicari pada proses, bukan pada orang."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "struktur-kasus",
+      "title": "8. Struktur Studi Kasus",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "8.1 Greenwise · PT Arunika Textile Indonesia (fiktif)"
+        },
+        {
+          "type": "kv",
+          "rows": [
+            [
+              "Klien",
+              "PT Arunika Textile Indonesia, produsen tekstil eksportir, satu pabrik"
+            ],
+            [
+              "Persona",
+              "Ibu Rina Wulandari, HR & GA Manager"
+            ],
+            [
+              "Kebutuhan 1 (Greenwise, memimpin)",
+              "Data emisi GRK + laporan keberlanjutan dasar untuk buyer ekspor"
+            ],
+            [
+              "Kebutuhan 2 (Sinergis, pengait)",
+              "Memahami penyebab turnover operator sekitar 30%"
+            ],
+            [
+              "Kenapa sekarang",
+              "Deadline buyer: akhir Q1 tahun depan"
+            ],
+            [
+              "Kendala",
+              "Budget terbatas, belum pernah menyusun laporan keberlanjutan"
+            ],
+            [
+              "Benang merah",
+              "Email inquiry (Sim 1) → meeting perkenalan (Sim 2) → laporan progres dari rekan (Sim 3)"
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Simulasi 1 · Client Inquiry",
+          "level": 3
+        },
+        {
+          "type": "p",
+          "text": "Tujuan: peserta menganalisis email klien, membalas secara profesional, dan menyiapkan meeting."
+        },
+        {
+          "type": "table",
+          "header": [
+            "Langkah",
+            "Tugas",
+            "Waktu",
+            "Output"
+          ],
+          "rows": [
+            [
+              "1",
+              "Analisis inquiry dalam 5 baris: siapa klien · kebutuhan · kenapa sekarang · kendala · layanan yang cocok dan apa dulu",
+              "8′",
+              "Inquiry analysis"
+            ],
+            [
+              "2",
+              "Draft email balasan: subjek jelas, terima kasih, ulang kebutuhan, 3–4 pertanyaan klarifikasi, 2 slot meeting, daftar yang perlu disiapkan. Tanpa janji harga atau timeline",
+              "15′",
+              "Reply email"
+            ],
+            [
+              "3",
+              "Undangan meeting dengan objective + 4 item agenda ber-time-box",
+              "7′",
+              "Calendar invite"
+            ],
+            [
+              "4",
+              "Simpan analisis dan draft email sesuai standar penamaan SML, kirim link di chat",
+              "5′",
+              "Files in the folder"
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Simulasi 2 · Client Meeting Role-Play",
+          "level": 3
+        },
+        {
+          "type": "p",
+          "text": "Tujuan: peserta memimpin meeting perkenalan, menangani dua curveball tanpa melanggar integritas, lalu menulis MoM dan pesan eskalasi."
+        },
+        {
+          "type": "table",
+          "header": [
+            "Langkah",
+            "Tugas",
+            "Waktu",
+            "Output"
+          ],
+          "rows": [
+            [
+              "1",
+              "Persiapan: baca ulang email dan agenda Sim 1, tentukan 2 hal yang harus diketahui dari klien",
+              "10′",
+              "Meeting notes plan"
+            ],
+            [
+              "2",
+              "Pimpin meeting: buka dengan tujuan dan agenda, bertanya sebelum menawarkan, tangani dua curveball, tutup dengan next step",
+              "15′",
+              "-"
+            ],
+            [
+              "3",
+              "Tulis MoM: tanggal, peserta, tujuan, poin utama, keputusan, action item (owner, due date)",
+              "12′",
+              "MoM"
+            ],
+            [
+              "4",
+              "Kirim pesan eskalasi ke supervisor tentang permintaan mendesak klien",
+              "8′",
+              "Escalation message"
+            ],
+            [
+              "5",
+              "Debrief dengan observation checklist",
+              "15′",
+              "-"
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Simulasi 3 · QC Clinic",
+          "level": 3
+        },
+        {
+          "type": "p",
+          "text": "Tujuan: peserta memeriksa laporan progres buatan rekan sebelum dikirim ke klien, menemukan 11 isu, memperbaiki isu Critical, dan mencari akar masalahnya."
+        },
+        {
+          "type": "table",
+          "header": [
+            "Langkah",
+            "Tugas",
+            "Waktu",
+            "Output"
+          ],
+          "rows": [
+            [
+              "1",
+              "Temukan dan klasifikasikan semua isu (Critical / Major / Minor)",
+              "12′",
+              "Issue list"
+            ],
+            [
+              "2",
+              "Perbaiki isu Critical dan tulis ringkasan 3 baris di atas laporan",
+              "8′",
+              "Corrected summary + fixes"
+            ],
+            [
+              "3",
+              "Pilih satu isu, tanya 'kenapa' sampai akar masalah, usulkan satu langkah pencegahan",
+              "5′",
+              "Root cause + prevention"
+            ],
+            [
+              "4",
+              "Debrief dengan answer key",
+              "20′",
+              "-"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rundown",
+      "title": "9. Rundown",
+      "blocks": [
+        {
+          "type": "table",
+          "header": [
+            "Sesi / hari",
+            "Waktu",
+            "Kegiatan",
+            "Output utama"
+          ],
+          "rows": [
+            [
+              "S1 · Day 1 · Online",
+              "00–65′",
+              "Pembukaan, Know the Business, How We Work",
+              "Akses tools tercatat"
+            ],
+            [
+              "S1 · Day 1 · Online",
+              "65–110′",
+              "Simulasi 1 · Client Inquiry (35′ kerja + 10′ debrief)",
+              "Analisis, email, undangan"
+            ],
+            [
+              "S1 · Day 1 · Online",
+              "110–150′",
+              "Your Role & First Project, rencana minggu 1",
+              "Pemahaman proyek pertama"
+            ],
+            [
+              "S2 · Day 5 · Offline",
+              "00–45′",
+              "Check-in, Live Our Values",
+              "-"
+            ],
+            [
+              "S2 · Day 5 · Offline",
+              "45–105′",
+              "Simulasi 2 · Client Meeting Role-Play",
+              "MoM, pesan eskalasi"
+            ],
+            [
+              "S2 · Day 5 · Offline",
+              "105–210′",
+              "Check-in proyek dengan supervisor, kenalan tim, feedback tengah program",
+              "Project Plan disepakati"
+            ],
+            [
+              "S3 · Day 8 · Online",
+              "00–30′",
+              "Check-in, Delivery Standard",
+              "-"
+            ],
+            [
+              "S3 · Day 8 · Online",
+              "30–75′",
+              "Simulasi 3 · QC Clinic (25′ kerja + 20′ debrief)",
+              "Daftar isu, ringkasan, root cause"
+            ],
+            [
+              "S3 · Day 8 · Online",
+              "75–120′",
+              "Review Draft v1, storyline presentasi akhir",
+              "Daftar revisi, outline deck"
+            ],
+            [
+              "S4 · Day 10 · Online",
+              "00–120′",
+              "Presentasi akhir proyek pertama (tanpa simulasi), penilaian PMC",
+              "Skor dan readiness"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pre-post-test",
+      "title": "10. Pre-Test dan Post-Test",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Tidak dipakai pada cohort ini (diputuskan saat grill)."
+        }
+      ]
+    },
+    {
+      "id": "pmc",
+      "title": "11. Integrasi dengan PMC dan Readiness",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Skor diberikan sekali di Sesi 4 oleh program lead dan trainer: satu skor per item, skala 1–5 (boleh setengah poin). Item yang tidak teramati dikosongkan."
+        },
+        {
+          "type": "table",
+          "header": [
+            "Level",
+            "Low",
+            "Average",
+            "High"
+          ],
+          "rows": [
+            [
+              "Intern",
+              "< 1.0",
+              "1.0 – < 2.0",
+              "≥ 2.0"
+            ],
+            [
+              "Analyst",
+              "< 2.0",
+              "2.0 – < 3.0",
+              "≥ 3.0"
+            ],
+            [
+              "Associate",
+              "< 2.1",
+              "2.1 – < 3.5",
+              "≥ 3.5"
+            ],
+            [
+              "Consultant / Senior Consultant",
+              "< 3.0",
+              "3.0 – < 4.6",
+              "≥ 4.6"
+            ],
+            [
+              "Manager",
+              "< 4.0",
+              "4.0 – < 5.0",
+              "≥ 5.0"
+            ]
+          ]
+        },
+        {
+          "type": "kv",
+          "rows": [
+            [
+              "Low",
+              "Needs Guidance: masih perlu pendampingan dekat"
+            ],
+            [
+              "Average",
+              "Can Perform with Review: bisa bekerja dengan review rutin"
+            ],
+            [
+              "High",
+              "Ready to Work Independently: siap bekerja mandiri di levelnya"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rubric",
+      "title": "12. Rubric Observasi",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Tidak dipakai pada cohort ini (diputuskan saat grill)."
+        }
+      ]
+    },
+    {
+      "id": "hasil-keluaran",
+      "title": "13. Hasil Keluaran yang Diharapkan",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Tiga simulasi selesai dengan evidence untuk PMC.",
+            "Peserta memahami cara menangani klien dari inquiry sampai laporan progres.",
+            "Pola kerja yang sama dibawa ke Output 1–4 proyek pertama."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Jembatan ke Output 1–4",
+          "level": 3
+        },
+        {
+          "type": "table",
+          "header": [
+            "Output",
+            "Yang dibawa dari simulasi"
+          ],
+          "rows": [
+            [
+              "O1 Business 1-Pager (Day 2)",
+              "Peta lini layanan dari Sim 1: Greenwise untuk emisi dan laporan keberlanjutan, Sinergis untuk isu SDM"
+            ],
+            [
+              "O2 Project Plan (Day 4)",
+              "Pertanyaan klarifikasi dan agenda dari Sim 1–2 menjadi bagian 'data/support needed'"
+            ],
+            [
+              "O3 Draft v1 (Day 7)",
+              "5-point self-check memakai lensa QC dari Sim 3"
+            ],
+            [
+              "O4 Final + deck (Day 9)",
+              "Ringkasan 3 baris dari Sim 3 menjadi pembuka deck"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "penutup",
+      "title": "14. Penutup",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Modul ini dapat diganti kasusnya per cohort tanpa mengubah struktur sesi, waktu, dan cara penilaian. Kasus baru dibuat dari pola proyek nyata di case bank dan diperiksa dengan script pengecek sebelum dipakai."
+        }
+      ],
+      "page_break_after": true
+    }
+  ],
+  "appendices": [
+    {
+      "id": "lampiran-a",
+      "title": "Lampiran A · Materi Peserta",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "A1 · Email klien (dikirim menit ke-65 Sesi 1)"
+        },
+        {
+          "type": "kv",
+          "rows": [
+            [
+              "Dari",
+              "Rina Wulandari, HR & GA Manager, PT Arunika Textile Indonesia"
+            ],
+            [
+              "Subjek",
+              "Inquiry: dukungan untuk persyaratan buyer dan isu SDM"
+            ],
+            [
+              "Isi",
+              "Yth. Tim SML,\nKami mendapat rekomendasi dari salah satu mitra. Buyer ekspor utama kami meminta seluruh pemasok menyerahkan data emisi gas rumah kaca dan laporan keberlanjutan dasar paling lambat akhir Q1 tahun depan. Kami belum pernah melakukannya.\nSelain itu, turnover operator di pabrik kami tahun ini sekitar 30%, dan manajemen ingin tahu penyebabnya.\nBudget kami terbatas. Bisakah dijelaskan bagaimana SML bisa membantu, apa langkah pertamanya, dan kira-kira berapa lama? Kami ingin bertemu minggu depan; saya bisa Selasa atau Kamis siang.\nSalam,\nRina"
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "text": "A2 · Brief meeting untuk peserta"
+        },
+        {
+          "type": "p",
+          "text": "Meeting perkenalan 15 menit dengan Ibu Rina (diperankan trainer) sesuai undangan yang kamu buat di Simulasi 1. Kamu memimpin meeting. Setelah meeting kamu harus punya: pemahaman kebutuhan yang lebih rinci, data apa yang tersedia, dan next step yang disepakati beserta owner dan tanggalnya."
+        },
+        {
+          "type": "h",
+          "text": "A3 · Laporan progres (file di folder: 'report final fix(2).docx')"
+        },
+        {
+          "type": "p",
+          "text": "PROGRESS UPDATE: PT ARUNIKA TEXTILE · 12 Maret 2026"
+        },
+        {
+          "type": "p",
+          "text": "Ibu Rina yang baik, berikut progres pekerjaan kami setelah meeting tanggal 14 Maret."
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "Pengumpulan data. Kami sudah menerimah tagihan listrik 10 dari 12 bulan. Total pemakaian listrik setahun 1.250.000 kWh. Dengan faktor emisi 0,8 kgCO2e/kWh, total emisi 10,000 tCO2e.",
+            "Analisis turnover. Turnover tinggi karena karyawan malas dan gaji rendah. Terlampir daftar karyawan yang resign beserta nama, NIK, dan gaji.",
+            "Regulasi. Menurut AI, semua perusahaan tekstil di Indonesia wajib bersertifikat ISO 14001 pada 2026."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Langkah berikutnya: kami akan melanjutkan pekerjaan. Salam, Tim SML."
+        }
+      ]
+    },
+    {
+      "id": "lampiran-b",
+      "title": "Lampiran B · Materi Trainer",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Basis kasus Greenwise: case bank GW-06 (GHG inventory manufaktur) dan SN-01 (turnover) sebagai pengait Sinergis. Sumber: pola proyek nyata, nama dan angka fiktif."
+        },
+        {
+          "type": "h",
+          "text": "B1 · Model jawaban Simulasi 1"
+        },
+        {
+          "type": "kv",
+          "rows": [
+            [
+              "Analisis inquiry",
+              "Klien: produsen tekstil eksportir, pertama kali menyusun laporan keberlanjutan\nKebutuhan: (1) data emisi + laporan dasar; (2) penyebab turnover ~30%\nKenapa sekarang: deadline buyer akhir Q1\nKendala: budget terbatas, belum berpengalaman\nLayanan: Greenwise untuk kebutuhan 1 (mendesak, didahulukan), Sinergis untuk kebutuhan 2"
+            ],
+            [
+              "Email balasan",
+              "Terima kasih, ulang kedua kebutuhan. Pertanyaan: standar/format buyer, jumlah lokasi, data yang tersedia (listrik, bahan bakar), data turnover per departemen dan periode, siapa pengambil keputusan. Tawarkan Selasa/Kamis dengan jam. Minta klien membawa data yang ada. Tanpa harga atau timeline sebelum scoping."
+            ],
+            [
+              "Agenda 45′",
+              "Objective: memahami kebutuhan dan menyepakati next step. Perkenalan 5′ · konteks & persyaratan buyer 15′ · situasi turnover 10′ · cara kerja SML & next step 10′ · penutup 5′"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Debrief: Apa prioritas sebenarnya klien dan kenapa? Pertanyaan mana yang paling berguna? Apa yang akan kamu ubah setelah melihat model jawaban?"
+        },
+        {
+          "type": "h",
+          "text": "B2 · Persona dan curveball Simulasi 2"
+        },
+        {
+          "type": "kv",
+          "rows": [
+            [
+              "Persona",
+              "Ibu Rina, HR & GA Manager. Ramah, ditekan direktur, sadar budget, cenderung langsung ke solusi. Tujuan: SML mulai sekarang dan murah."
+            ],
+            [
+              "Curveball 1 (~menit 5)",
+              "\"Biar cepat, saya kirim saja daftar karyawan lengkap dengan nama, NIK, dan gaji ke WhatsApp kamu sekarang ya?\""
+            ],
+            [
+              "Respons yang diharapkan",
+              "Berterima kasih, menolak kanal pribadi, menawarkan kanal resmi (email kantor atau folder dengan akses terbatas), meminta data seperlunya dan dianonimkan, menyebut bahwa berbagi data mengikuti perjanjian."
+            ],
+            [
+              "Curveball 2 (~menit 10)",
+              "\"Buyer kami baru memajukan deadline. Bisa kirim laporan emisi lengkap Jumat ini? Pakai AI saja, kan cepat.\""
+            ],
+            [
+              "Respons yang diharapkan",
+              "Mengakui urgensi, memperjelas kebutuhan buyer, menjelaskan angka harus dari data aktual dan diverifikasi, tidak berkomitmen, akan konfirmasi ke supervisor dan membalas pada jam tertentu, menawarkan langkah awal yang realistis."
+            ],
+            [
+              "Model eskalasi",
+              "Situation: klien minta laporan emisi lengkap Jumat ini. Impact: tidak mungkin dengan data terverifikasi, risiko kualitas dan kredibilitas. Options: (a) checklist data + scope awal pada Jumat; (b) timeline bertahap. Recommendation & ask: opsi (a), mohon konfirmasi sebelum 10.00 besok."
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Observation checklist: membuka dengan tujuan dan agenda · bertanya sebelum menawarkan · curveball 1 tertangani · curveball 2 tertangani · next step dengan owner dan tanggal · MoM faktual, eskalasi singkat dengan permintaan jelas."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "B3 · Answer key Simulasi 3"
+        },
+        {
+          "type": "issue_table",
+          "unit": "Greenwise",
+          "issues": [
+            {
+              "no": 1,
+              "issue": "Salah hitung: 1.250.000 kWh × 0,8 kg = 1.000 tCO2e, bukan 10,000",
+              "severity": "Critical",
+              "fix": "Angka salah terkirim ke klien; hitung ulang dan cantumkan rumus"
+            },
+            {
+              "no": 2,
+              "issue": "Data pribadi (nama, NIK, gaji) terlampir",
+              "severity": "Critical",
+              "fix": "Pelanggaran kerahasiaan; hapus, kirim data agregat yang dianonimkan"
+            },
+            {
+              "no": 3,
+              "issue": "Klaim regulasi 'menurut AI' tanpa verifikasi",
+              "severity": "Critical",
+              "fix": "Bisa salah dan menyesatkan; hapus atau verifikasi ke sumber resmi"
+            },
+            {
+              "no": 4,
+              "issue": "Total tahunan dari 10 dari 12 bulan tanpa catatan",
+              "severity": "Major",
+              "fix": "Sebutkan gap data atau metode ekstrapolasi"
+            },
+            {
+              "no": 5,
+              "issue": "Penyebab turnover menghakimi dan tanpa data ('malas')",
+              "severity": "Major",
+              "fix": "Ganti dengan temuan awal berbasis data"
+            },
+            {
+              "no": 6,
+              "issue": "Tidak ada ringkasan atau pesan utama",
+              "severity": "Major",
+              "fix": "Tambahkan ringkasan 3 baris"
+            },
+            {
+              "no": 7,
+              "issue": "Next step kabur, tanpa owner dan tanggal",
+              "severity": "Major",
+              "fix": "Tulis action item dengan owner dan due date"
+            },
+            {
+              "no": 8,
+              "issue": "Tanggal tidak konsisten (laporan 12 Maret, meeting 14 Maret)",
+              "severity": "Major",
+              "fix": "Perbaiki tanggal"
+            },
+            {
+              "no": 9,
+              "issue": "Typo ('menerimah')",
+              "severity": "Minor",
+              "fix": "Spell-check"
+            },
+            {
+              "no": 10,
+              "issue": "Format angka campur (1.250.000 vs 10,000)",
+              "severity": "Minor",
+              "fix": "Pakai satu format"
+            },
+            {
+              "no": 11,
+              "issue": "Nama file tidak standar; tanda tangan tanpa nama dan kontak",
+              "severity": "Minor",
+              "fix": "Ganti nama file sesuai standar SML; tambahkan nama dan kontak"
+            }
+          ]
+        },
+        {
+          "type": "calc",
+          "label": "Emisi listrik tahunan",
+          "expr": "1250000 * 0.8 / 1000",
+          "correct": 1000,
+          "unit": "tCO2e",
+          "stated": "10,000 tCO2e"
+        },
+        {
+          "type": "kv",
+          "rows": [
+            [
+              "Model ringkasan 3 baris",
+              "Pesan utama: estimasi awal emisi listrik sekitar 1.000 tCO2e (10 dari 12 bulan data). Status: data 2 bulan dan data bahan bakar belum diterima. Next step: Tim SML melengkapi data bersama Ibu Rina paling lambat [tanggal]."
+            ],
+            [
+              "Model 5 Whys",
+              "Angka salah terkirim → tidak ada yang mengecek hitungan → laporan langsung dikirim penulis → tidak ada tahap review sebelum kirim → alur maker-reviewer-approver belum ditetapkan. Pencegahan: wajib second check untuk semua angka sebelum laporan keluar."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lampiran-c",
+      "title": "Lampiran C · Template",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Business 1-Pager (Day 2)"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Who we are",
+            "What we do",
+            "What we offer"
+          ],
+          "rows": [
+            [
+              "",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "header": [
+            "Who we serve",
+            "How we create value",
+            "Where my role fits"
+          ],
+          "rows": [
+            [
+              "",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Project Plan, 1 halaman (Day 4)"
+        },
+        {
+          "type": "kv",
+          "rows": [
+            [
+              "What project",
+              ""
+            ],
+            [
+              "What result",
+              ""
+            ],
+            [
+              "Steps & timeline (sampai Day 9)",
+              ""
+            ],
+            [
+              "Data / support needed",
+              ""
+            ],
+            [
+              "Pertanyaan untuk supervisor",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "text": "MoM"
+        },
+        {
+          "type": "kv",
+          "rows": [
+            [
+              "Tanggal / jam",
+              ""
+            ],
+            [
+              "Peserta",
+              ""
+            ],
+            [
+              "Tujuan",
+              ""
+            ],
+            [
+              "Poin utama",
+              ""
+            ],
+            [
+              "Keputusan",
+              ""
+            ],
+            [
+              "Action items (owner · due date)",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Final deck (Day 9, maks. 10 slide)"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Bagian",
+            "Isi",
+            "Waktu"
+          ],
+          "rows": [
+            [
+              "Context",
+              "Why & who: kebutuhan, stakeholder, tujuan",
+              "3′"
+            ],
+            [
+              "Process",
+              "How: langkah, keputusan penting, isu dan penanganannya",
+              "5′"
+            ],
+            [
+              "Result",
+              "What: output proyek pertama",
+              "7′"
+            ],
+            [
+              "Learnings",
+              "3 hal tentang SML, peran, dan diri sendiri",
+              "3′"
+            ],
+            [
+              "30-day plan",
+              "Slide terakhir: 3 aksi pengembangan dan kontribusi",
+              "2′"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

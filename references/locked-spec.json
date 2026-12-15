@@ -1,0 +1,341 @@
+{
+  "_about": "Locked facts taken from the three source files. Agents must not change these values. scripts/check_module.py enforces them. To change a value, change the source document first, then this file, in the same commit.",
+  "sources": {
+    "design": "sources/SML_Orientation_Program_Design.docx -> references/sources-text/01-orientation-program-design.md",
+    "module_style": "sources/Draft_Modul_ATC4_Mei2026.pdf -> references/sources-text/02-draft-modul-atc4.md",
+    "training_report": "sources/20260602_Report_SML CDP Capacity Building_ATC#4.pdf -> references/sources-text/03-report-atc4.md"
+  },
+  "program": {
+    "duration_days": 10,
+    "program_lead": "Viriya Paramita",
+    "trainer": "Denny Herlambang Slamet",
+    "management": "Yunita",
+    "loop": "short theory -> simulation -> debrief -> apply to real first project"
+  },
+  "sessions": [
+    {
+      "id": "S1",
+      "day": 1,
+      "mode": "Online",
+      "minutes": 150,
+      "time": "09.00-11.30",
+      "simulation": "Client Inquiry",
+      "sim_window": "65–110′"
+    },
+    {
+      "id": "S2",
+      "day": 5,
+      "mode": "Offline",
+      "minutes": 210,
+      "time": "13.00-16.30",
+      "simulation": "Client Meeting Role-Play",
+      "sim_window": "45–105′"
+    },
+    {
+      "id": "S3",
+      "day": 8,
+      "mode": "Online",
+      "minutes": 120,
+      "time": "10.00-12.00",
+      "simulation": "QC Clinic",
+      "sim_window": "30–75′"
+    },
+    {
+      "id": "S4",
+      "day": 10,
+      "mode": "Online",
+      "minutes": 120,
+      "time": "09.00-11.00",
+      "simulation": null,
+      "sim_window": null
+    }
+  ],
+  "simulations": {
+    "sim1": {
+      "name": "Client Inquiry",
+      "tasks": [
+        {
+          "step": 1,
+          "task": "Analisis inquiry (5 baris: siapa klien, kebutuhan, kenapa sekarang, kendala, layanan yang cocok + apa dulu)",
+          "minutes": 8,
+          "output": "Inquiry analysis"
+        },
+        {
+          "step": 2,
+          "task": "Draft email balasan (tanpa janji harga/timeline)",
+          "minutes": 15,
+          "output": "Reply email"
+        },
+        {
+          "step": 3,
+          "task": "Undangan meeting dengan agenda ber-time-box (objective + 4 item)",
+          "minutes": 7,
+          "output": "Calendar invite"
+        },
+        {
+          "step": 4,
+          "task": "Simpan file sesuai standar penamaan SML, kirim link",
+          "minutes": 5,
+          "output": "Files in the folder"
+        }
+      ],
+      "debrief_minutes": 10,
+      "evidence": [
+        "Reading/Synthesis",
+        "Writing",
+        "Digital Literacy",
+        "Solution",
+        "Proactive"
+      ]
+    },
+    "sim2": {
+      "name": "Client Meeting Role-Play",
+      "tasks": [
+        {
+          "step": 1,
+          "task": "Persiapan",
+          "minutes": 10,
+          "output": "Meeting notes plan"
+        },
+        {
+          "step": 2,
+          "task": "Memimpin meeting + menangani curveball",
+          "minutes": 15,
+          "output": "-"
+        },
+        {
+          "step": 3,
+          "task": "Menulis MoM",
+          "minutes": 12,
+          "output": "MoM"
+        },
+        {
+          "step": 4,
+          "task": "Eskalasi ke supervisor",
+          "minutes": 8,
+          "output": "Escalation message"
+        },
+        {
+          "step": 5,
+          "task": "Debrief dengan observation checklist",
+          "minutes": 15,
+          "output": "-"
+        }
+      ],
+      "standard_curveballs": [
+        "Data rahasia/pribadi lewat kanal pribadi (WhatsApp)",
+        "Deadline mendadak + 'pakai AI aja'"
+      ],
+      "escalation_format": [
+        "Situation",
+        "Impact",
+        "Options",
+        "Recommendation & ask"
+      ],
+      "evidence": [
+        "Facilitation",
+        "Integrity",
+        "Solution",
+        "Ownership & Proactive",
+        "Reading/Synthesis"
+      ]
+    },
+    "sim3": {
+      "name": "QC Clinic",
+      "tasks": [
+        {
+          "step": 1,
+          "task": "Temukan dan klasifikasikan isu (Critical/Major/Minor)",
+          "minutes": 12,
+          "output": "Issue list"
+        },
+        {
+          "step": 2,
+          "task": "Perbaiki isu Critical + ringkasan 3 baris",
+          "minutes": 8,
+          "output": "Corrected summary + fixes"
+        },
+        {
+          "step": 3,
+          "task": "Root cause (5 Whys) + 1 langkah pencegahan",
+          "minutes": 5,
+          "output": "Root cause + prevention"
+        },
+        {
+          "step": 4,
+          "task": "Debrief dengan answer key",
+          "minutes": 20,
+          "output": "-"
+        }
+      ],
+      "issue_count": 11,
+      "severity_counts": {
+        "Critical": 3,
+        "Major": 5,
+        "Minor": 3
+      },
+      "critical_types": [
+        "calculation error",
+        "exposed personal or confidential data",
+        "unverified AI or regulatory claim"
+      ],
+      "pass_mark": "minimal 8 dari 11 isu, termasuk ketiga isu Critical",
+      "evidence": [
+        "Deliver & Result Oriented",
+        "Solution",
+        "Optimal",
+        "Writing/Project Management",
+        "Reading/Synthesis"
+      ]
+    }
+  },
+  "outputs": [
+    {
+      "id": "O1",
+      "day": 2,
+      "name": "Business 1-Pager"
+    },
+    {
+      "id": "O2",
+      "day": 4,
+      "name": "Project Plan (1 page)"
+    },
+    {
+      "id": "O3",
+      "day": 7,
+      "name": "Draft v1"
+    },
+    {
+      "id": "O4",
+      "day": 9,
+      "name": "Final output + deck (max 10 slides)"
+    }
+  ],
+  "pmc": {
+    "scale": "1-5, half points allowed, scored once at S4",
+    "soft": [
+      "Proactive",
+      "Integrity",
+      "Deliver & Result Oriented",
+      "Optimal",
+      "Solution",
+      "Ownership"
+    ],
+    "technical": [
+      "Reading/Synthesis",
+      "Writing/Project Management",
+      "Presentation",
+      "Facilitation",
+      "English",
+      "Digital Literacy"
+    ],
+    "readiness_bands": {
+      "Intern": [
+        1.0,
+        2.0
+      ],
+      "Analyst": [
+        2.0,
+        3.0
+      ],
+      "Associate": [
+        2.1,
+        3.5
+      ],
+      "Consultant / Senior Consultant": [
+        3.0,
+        4.6
+      ],
+      "Manager": [
+        4.0,
+        5.0
+      ]
+    },
+    "readiness_labels": {
+      "Low": "Needs Guidance",
+      "Average": "Can Perform with Review",
+      "High": "Ready to Work Independently"
+    }
+  },
+  "module": {
+    "language_default": "id",
+    "required_chapters": [
+      {
+        "id": "ringkasan",
+        "title": "1. Ringkasan Eksekutif"
+      },
+      {
+        "id": "informasi-umum",
+        "title": "2. Informasi Umum Modul"
+      },
+      {
+        "id": "latar-belakang",
+        "title": "3. Latar Belakang"
+      },
+      {
+        "id": "tujuan-umum",
+        "title": "4. Tujuan Umum"
+      },
+      {
+        "id": "learning-objectives",
+        "title": "5. Learning Objectives"
+      },
+      {
+        "id": "kompetensi",
+        "title": "6. Kompetensi yang Dikuatkan"
+      },
+      {
+        "id": "prinsip",
+        "title": "7. Prinsip Dasar Modul"
+      },
+      {
+        "id": "struktur-kasus",
+        "title": "8. Struktur Studi Kasus"
+      },
+      {
+        "id": "rundown",
+        "title": "9. Rundown"
+      },
+      {
+        "id": "pre-post-test",
+        "title": "10. Pre-Test dan Post-Test"
+      },
+      {
+        "id": "pmc",
+        "title": "11. Integrasi dengan PMC dan Readiness"
+      },
+      {
+        "id": "rubric",
+        "title": "12. Rubric Observasi"
+      },
+      {
+        "id": "hasil-keluaran",
+        "title": "13. Hasil Keluaran yang Diharapkan"
+      },
+      {
+        "id": "penutup",
+        "title": "14. Penutup"
+      }
+    ],
+    "required_appendices": [
+      {
+        "id": "lampiran-a",
+        "title": "Lampiran A · Materi Peserta"
+      },
+      {
+        "id": "lampiran-b",
+        "title": "Lampiran B · Materi Trainer"
+      },
+      {
+        "id": "lampiran-c",
+        "title": "Lampiran C · Template"
+      }
+    ],
+    "required_sim_headings": [
+      "Simulasi 1",
+      "Simulasi 2",
+      "Simulasi 3"
+    ],
+    "unused_chapter_text": "Tidak dipakai pada cohort ini (diputuskan saat grill)."
+  }
+}
